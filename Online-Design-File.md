@@ -15,15 +15,15 @@ The final system successfully demonstrates coordinated control of multiple actua
 
 ## Design Description  
 
-# Problem Definition
+### Problem Definition
 
 The problem addressed in this project is the lack of an automatic disco ball system that responds dynamically to sound. The system must detect sound levels, activate mechanical motion and lighting, and return to its original configuration when sound decreases. The design must be reliable, safe, compact, and cost-effective.
 
-# Design Constraints and Known Information
+### Design Constraints and Known Information
 
 The system was developed under several constraints. Cost required the use of affordable and readily available components. Time constraints required the majority of the system to be completed before Spring Break to allow for testing and refinement. Safety required minimizing hazards from exposed wiring, moving parts, and bright lighting. Size constraints required the system to be compact and portable for demonstration. Reliability required the sound sensor to activate only under intended conditions without excessive false triggering.
 
-# System Overview
+### System Overview
 
 The system consists of three primary subsystems:
 
@@ -39,7 +39,7 @@ The light arms are constructed using wooden rods connected to a spool mechanism 
 
 All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support and improves safety by containing electrical components and wiring.
 
-# Design Development and Iteration
+### Design Development and Iteration
 
 Initial testing focused on individual subsystems before full integration. The sound sensor was tested first to determine appropriate threshold values. The LED system was then tested to confirm brightness and functionality. Each of the three motors was tested independently to verify motion and reliability.
 
@@ -97,7 +97,7 @@ Testing individual subsystems before integration was a critical decision that al
 
 Overall, the design reflects a balance between functionality, simplicity, and feasibility within the given constraints.
 
-# Sprint Retrospective
+### Sprint Retrospective
 
 What went well:
 The team developed a clear plan and understanding of system functionality. Subsystems were tested individually, and integration was completed successfully. The final system achieved all primary objectives.
@@ -108,14 +108,14 @@ Mechanical design details, particularly for the light arms, could have been fina
 What could be improved:
 Future work would focus on refining mechanical precision, improving sensor filtering, and enhancing overall system reliability.
 
-# Design Objectives (Product Backlog)
+### Design Objectives (Product Backlog)
 Disco ball rotates at a constant rate
 Light arms deploy downward using motor-driven mechanism
 LEDs illuminate the disco ball
 System activates based on sound threshold
 System resets when sound levels decrease
 
-# Conclusion
+### Conclusion
 
 This project successfully demonstrates the design and implementation of a sound-activated disco ball system with coordinated mechanical and electrical outputs. The system meets its intended objectives and operates reliably within the defined constraints.
 
