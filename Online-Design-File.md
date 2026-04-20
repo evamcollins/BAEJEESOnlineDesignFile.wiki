@@ -52,22 +52,28 @@ The light arms are constructed using wooden rods connected to a spool mechanism 
 
 All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support and improves safety by containing electrical components and wiring.  
 
-*INSERT ENGINEERING DRAWINGS HERE (labeled sketches of light arm system, spool mechanism, enclosure dimensions)*  
+*INSERT ENGINEERING DRAWINGS HERE (fully labeled drawings with dimensions of light arms, spool mechanism, enclosure, and motor placement)*  
 
 ---
 
 ### Electrical Design  
 
-*INSERT CIRCUIT SCHEMATIC HERE (complete wiring diagram)*  
+*INSERT CIRCUIT SCHEMATIC HERE (complete labeled wiring diagram including Arduino, sound sensor, motors, LEDs, and power connections)*  
 
 **Component List with Model Numbers:**  
 * Arduino: [INSERT MODEL]  
 * Sound Sensor: [INSERT MODEL]  
-* Motors (x3): [INSERT MODEL + SPECS]  
+* Motors (x3): [INSERT MODEL + VOLTAGE + RPM]  
 * LEDs: [INSERT TYPE/MODEL]  
 * Power Supply: [INSERT MODEL/VOLTAGE]  
 * Transistors/Drivers: [INSERT MODEL]  
 * Other Components: [RESISTORS, WIRES, ETC.]  
+
+---
+
+### Control Logic (Code)  
+
+*INSERT FINAL CODE HERE (complete Arduino program controlling sensor input, motor activation, LED output, and reset condition)*  
 
 ---
 
@@ -100,12 +106,10 @@ After individual testing:
 * Reset behavior tested by lowering sound levels  
 
 **Test Equipment (with Model Numbers):**  
-* Multimeter: [INSERT MODEL]  
-* Power Supply: [INSERT MODEL]  
-* Arduino: [INSERT MODEL]  
-* Sound Sensor: [INSERT MODEL]  
-
-*INSERT FINAL CODE HERE (Arduino program used for system control)*  
+* Multimeter: [INSERT MODEL NUMBER]  
+* Power Supply: [INSERT MODEL NUMBER]  
+* Arduino: [INSERT MODEL NUMBER]  
+* Sound Sensor: [INSERT MODEL NUMBER]  
 
 ---
 
@@ -122,7 +126,7 @@ The system reset properly when sound levels dropped below the threshold.
 
 Calibration improved reliability, though slight sensitivity to background noise remained.  
 
-*INSERT DATA TABLE OR MEASURED VALUES HERE (threshold values, timing, etc.)*  
+*INSERT DATA TABLE HERE (sound threshold values, response time, reset delay measurements)*  
 
 ---
 
@@ -130,14 +134,22 @@ Calibration improved reliability, though slight sensitivity to background noise 
 
 The system performs effectively when sound levels are clearly above background noise. The coordinated activation of motors and lighting demonstrates successful integration of subsystems.  
 
-The reset functionality improves performance by preventing constant activation during fluctuating sound conditions.  
+The system can:  
+* Detect sound and activate all subsystems simultaneously  
+* Deploy light arms and rotate the disco ball reliably  
+* Reset automatically when sound decreases  
+
+The system cannot:  
+* Fully filter out all background noise  
+* Adjust motor speed dynamically  
+
+The system works best in:  
+* Environments with clear, loud sound input (music, clapping)  
 
 Limitations include:  
 * Sensitivity to ambient noise  
 * Dependence on consistent motor performance  
 * Reduced LED visibility in bright environments  
-
-Despite these limitations, the system meets all design objectives and performs reliably for demonstration purposes.  
 
 ---
 
