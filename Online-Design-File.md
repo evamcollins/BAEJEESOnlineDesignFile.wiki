@@ -1,7 +1,7 @@
 # Sound-Activated Disco Ball System Design File  
 
 **Group Members:** Eva Collins, Logan Dick, Bailey DiOrio, Lindsay Hall  
-**Date Submitted:** April 24th, 2026 
+**Date Submitted:** April 24th, 2026  
 
 ---
 
@@ -15,108 +15,182 @@ The final system successfully demonstrates coordinated control of multiple actua
 
 ## Design Description  
 
-### Problem Definition
+### Problem Definition  
 
 The problem addressed in this project is the lack of an automatic disco ball system that responds dynamically to sound. The system must detect sound levels, activate mechanical motion and lighting, and return to its original configuration when sound decreases. The design must be reliable, safe, compact, and cost-effective.
 
-### Design Constraints and Known Information
+### Design Constraints and Known Information  
 
-The system was developed under several constraints. Cost required the use of affordable and readily available components. Time constraints required the majority of the system to be completed before Spring Break to allow for testing and refinement. Safety required minimizing hazards from exposed wiring, moving parts, and bright lighting. Size constraints required the system to be compact and portable for demonstration. Reliability required the sound sensor to activate only under intended conditions without excessive false triggering.
+The system was developed under several constraints.  
+* Cost required the use of affordable and readily available components.  
+* Time constraints required the majority of the system to be completed before Spring Break to allow for testing and refinement.  
+* Safety required minimizing hazards from exposed wiring, moving parts, and bright lighting.  
+* Size constraints required the system to be compact and portable for demonstration.  
+* Reliability required the sound sensor to activate only under intended conditions without excessive false triggering.  
 
-### System Overview
+### System Overview  
 
 The system consists of three primary subsystems:
 
-1. Sound Detection Subsystem
-A microphone-based sound sensor continuously measures ambient noise levels and outputs a signal to the controller.
-2. Control Subsystem
-An Arduino microcontroller processes the sensor signal and compares it to a predefined threshold. If the threshold is exceeded, the system activates all output components simultaneously. A reset condition is included so the system returns to its default state when sound is no longer sufficient.
-3. Output Subsystem
-The output subsystem consists of three motors and an LED lighting system. Two motors control the motion of light arms, which are attached to wooden rods and a spool mechanism. When activated, these motors lower the light arms downward. A third motor rotates the disco ball at a constant speed. At the same time, LEDs turn on and illuminate the disco ball to create reflected light patterns.
-Mechanical Design and Assembly
+1. **Sound Detection Subsystem**  
+A microphone-based sound sensor continuously measures ambient noise levels and outputs a signal to the controller.  
 
-The light arms are constructed using wooden rods connected to a spool mechanism driven by motors. When activated, the spool unwinds and lowers the arms into position. The disco ball is mounted to a separate motor that provides continuous rotation.
+2. **Control Subsystem**  
+An Arduino microcontroller processes the sensor signal and compares it to a predefined threshold. If the threshold is exceeded, the system activates all output components simultaneously. A reset condition is included so the system returns to its default state when sound is no longer sufficient.  
 
-All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support and improves safety by containing electrical components and wiring.
+3. **Output Subsystem**  
+The output subsystem consists of three motors and an LED lighting system.  
+* Two motors control the motion of light arms, which are attached to wooden rods and a spool mechanism.  
+* One motor rotates the disco ball at a constant speed.  
+* LEDs turn on simultaneously to illuminate the disco ball.  
 
-### Design Development and Iteration
+---
 
-Initial testing focused on individual subsystems before full integration. The sound sensor was tested first to determine appropriate threshold values. The LED system was then tested to confirm brightness and functionality. Each of the three motors was tested independently to verify motion and reliability.
+### Mechanical Design and Assembly  
 
-After subsystem testing, all components were integrated into a single circuit. Following integration, a physical enclosure was constructed, and wiring was extended through the top of the box to connect external components.
+The light arms are constructed using wooden rods connected to a spool mechanism driven by motors. When activated, the spool unwinds and lowers the arms into position. The disco ball is mounted to a separate motor that provides continuous rotation.  
 
-Final adjustments included tuning the sound sensor threshold to reduce false triggering and modifying the control logic to ensure the system resets when sound levels drop below the required threshold.
+All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support and improves safety by containing electrical components and wiring.  
+
+*INSERT ENGINEERING DRAWINGS HERE (labeled sketches of light arm system, spool mechanism, enclosure dimensions)*  
+
+---
+
+### Electrical Design  
+
+*INSERT CIRCUIT SCHEMATIC HERE (complete wiring diagram)*  
+
+**Component List with Model Numbers:**  
+* Arduino: [INSERT MODEL]  
+* Sound Sensor: [INSERT MODEL]  
+* Motors (x3): [INSERT MODEL + SPECS]  
+* LEDs: [INSERT TYPE/MODEL]  
+* Power Supply: [INSERT MODEL/VOLTAGE]  
+* Transistors/Drivers: [INSERT MODEL]  
+* Other Components: [RESISTORS, WIRES, ETC.]  
+
+---
+
+### Design Development and Iteration  
+
+Initial testing focused on individual subsystems before full integration.  
+* The sound sensor was tested first to determine appropriate threshold values.  
+* The LED system was tested to confirm brightness and functionality.  
+* Each of the three motors was tested independently to verify motion and reliability.  
+
+After subsystem testing, all components were integrated into a single circuit. Following integration, a physical enclosure was constructed, and wiring was extended through the top of the box to connect external components.  
+
+Final adjustments included:  
+* Tuning the sound sensor threshold to reduce false triggering  
+* Adding reset logic so the system turns off when sound decreases  
 
 ---
 
 ## Testing Description  
 
-Testing was conducted in a structured sequence to ensure each component functioned correctly before full system integration.
+Testing was conducted in a structured sequence to ensure each component functioned correctly before full system integration.  
 
-First, the sound sensor was tested independently by measuring its response to different sound levels. This allowed for calibration of the activation threshold.
+* Sound sensor tested under varying sound levels to determine threshold  
+* LEDs tested for brightness and reflection effectiveness  
+* Motors tested individually for motion (light arms and rotation)  
 
-Next, the LED system was tested to confirm proper operation and sufficient brightness for reflecting off the disco ball.
+After individual testing:  
+* All components were combined into one circuit  
+* System tested using music and controlled sound input  
+* Reset behavior tested by lowering sound levels  
 
-Each of the three motors was then tested individually. The two light arm motors were tested for controlled lowering and raising motion, while the disco ball motor was tested for continuous rotation.
+**Test Equipment (with Model Numbers):**  
+* Multimeter: [INSERT MODEL]  
+* Power Supply: [INSERT MODEL]  
+* Arduino: [INSERT MODEL]  
+* Sound Sensor: [INSERT MODEL]  
 
-After individual testing, all components were combined into a single circuit. Full system testing was conducted by introducing sound inputs such as music and observing system response. The delay and reset behavior were also tested by reducing sound levels and verifying that the system returned to its original state.
+*INSERT FINAL CODE HERE (Arduino program used for system control)*  
 
 ---
 
 ## Testing Results  
 
-The system successfully activated when sound levels exceeded the defined threshold. Both light arms lowered smoothly using the spool mechanism, and the disco ball rotated continuously. The LED lights illuminated simultaneously, producing visible reflections.
+The system successfully activated when sound levels exceeded the defined threshold.  
+* Light arms lowered smoothly using the spool mechanism  
+* Disco ball rotated continuously  
+* LEDs illuminated simultaneously and reflected off the disco ball  
 
-The system reset properly when sound levels dropped below the threshold. The delay and reset logic prevented rapid cycling and ensured stable operation.
+The system reset properly when sound levels dropped below the threshold.  
+* Delay prevented rapid cycling  
+* System returned to original position  
 
-Calibration of the sound sensor improved reliability, though minor sensitivity to background noise remained. Overall, the integrated system functioned as intended.
+Calibration improved reliability, though slight sensitivity to background noise remained.  
+
+*INSERT DATA TABLE OR MEASURED VALUES HERE (threshold values, timing, etc.)*  
 
 ---
 
 ## Test Results Discussion  
 
-The system performs effectively when there is a clear distinction between background noise and triggering sound levels. The coordinated activation of motors and lighting demonstrates successful integration of multiple subsystems.
+The system performs effectively when sound levels are clearly above background noise. The coordinated activation of motors and lighting demonstrates successful integration of subsystems.  
 
-The reset functionality significantly improves performance by preventing continuous activation when sound is inconsistent. This makes the system more stable and predictable during operation.
+The reset functionality improves performance by preventing constant activation during fluctuating sound conditions.  
 
-Limitations include sensitivity to ambient noise, which may still cause occasional unintended activation. Additionally, the mechanical system depends on consistent motor performance, and any variation in motor speed can affect synchronization.
+Limitations include:  
+* Sensitivity to ambient noise  
+* Dependence on consistent motor performance  
+* Reduced LED visibility in bright environments  
 
-Despite these limitations, the system meets its design objectives and performs reliably in typical demonstration conditions.
+Despite these limitations, the system meets all design objectives and performs reliably for demonstration purposes.  
 
 ---
 
 ## Design Decision Discussion  
 
-Key design decisions were made to balance complexity, reliability, and constraints. The use of multiple motors allowed separation of functions, with dedicated motors for light arm movement and disco ball rotation. The spool-based mechanism for lowering the light arms was selected for simplicity and ease of implementation using available materials.
+Key design decisions included:  
 
-The system was designed to activate all outputs simultaneously when triggered, simplifying control logic and ensuring synchronized behavior. A reset condition based on sound level was added to improve usability and prevent continuous operation when sound decreases.
+* Using three separate motors to isolate functions (two for light arms, one for rotation)  
+* Selecting a spool-based mechanism for simplicity and reliability  
+* Activating all outputs simultaneously to simplify control logic  
+* Adding reset logic based on sound level to improve usability  
 
-Component selection was influenced by cost and availability, leading to the use of common materials such as wood for structural elements. The enclosure design improved safety and organization of components.
+Additional considerations:  
+* Cost influenced selection of affordable materials (wood enclosure, basic components)  
+* Safety influenced enclosed design and secured wiring  
+* Reliability required careful tuning of the sound sensor  
 
-Testing individual subsystems before integration was a critical decision that allowed issues to be identified early. Final adjustments, including threshold tuning and reset logic, were necessary to achieve reliable system performance.
+Testing subsystems before full integration allowed early identification of issues and improved final performance.  
 
-Overall, the design reflects a balance between functionality, simplicity, and feasibility within the given constraints.
+---
 
-### Sprint Retrospective
+### Sprint Retrospective  
 
-What went well:
-The team developed a clear plan and understanding of system functionality. Subsystems were tested individually, and integration was completed successfully. The final system achieved all primary objectives.
+What went well:  
+* The team developed a clear plan and understanding of system functionality  
+* Subsystems were tested individually before integration  
+* Full system integration was completed successfully  
+* Final system achieved all primary objectives  
 
-What could have gone better:
-Mechanical design details, particularly for the light arms, could have been finalized earlier. Additional early testing with full components would have improved efficiency. Missing a scrum due to illness slowed initial progress.
+What could have gone better:  
+* Light arm mechanical design could have been finalized earlier  
+* More full-system testing earlier would have improved efficiency  
+* Missing a scrum slowed early progress  
 
-What could be improved:
-Future work would focus on refining mechanical precision, improving sensor filtering, and enhancing overall system reliability.
+What could be improved:  
+* Improve mechanical precision of light arms  
+* Refine sensor filtering  
+* Improve overall system reliability  
 
-### Design Objectives (Product Backlog)
-Disco ball rotates at a constant rate
-Light arms deploy downward using motor-driven mechanism
-LEDs illuminate the disco ball
-System activates based on sound threshold
-System resets when sound levels decrease
+---
 
-### Conclusion
+### Design Objectives (Product Backlog)  
 
-This project successfully demonstrates the design and implementation of a sound-activated disco ball system with coordinated mechanical and electrical outputs. The system meets its intended objectives and operates reliably within the defined constraints.
+* Disco ball rotates at a constant rate  
+* Light arms deploy downward using motor-driven mechanism  
+* LEDs illuminate the disco ball  
+* System activates based on sound threshold  
+* System resets when sound levels decrease  
 
-The final design provides a strong foundation for future improvements, including enhanced sensor accuracy, improved mechanical control, and expanded lighting capabilities.
+---
+
+### Conclusion  
+
+This project successfully demonstrates the design and implementation of a sound-activated disco ball system with coordinated mechanical and electrical outputs. The system meets its intended objectives and operates reliably within the defined constraints.  
+
+The final design provides a strong foundation for future improvements, including enhanced sensor accuracy, improved mechanical control, and expanded lighting capabilities.  
