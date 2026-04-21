@@ -193,10 +193,10 @@ What could be improved:
 
 ### Design Objectives (Product Backlog)  
 
+* System activates based on sound threshold  
 * Disco ball rotates at a constant rate  
 * Light arms deploy downward using motor-driven mechanism  
 * LEDs illuminate the disco ball  
-* System activates based on sound threshold  
 * System resets when sound levels decrease  
 
 ---
