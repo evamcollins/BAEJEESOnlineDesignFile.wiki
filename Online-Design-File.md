@@ -23,8 +23,7 @@ The problem addressed in this project is the lack of an automatic disco ball sys
 
 The system was developed under several constraints.  
 * Cost required the use of affordable and readily available components.  
-* Time constraints required the majority of the system to be completed before Spring Break to allow for testing and refinement.  
-* Safety required minimizing hazards from exposed wiring, moving parts, and bright lighting.  
+* Time constraints required the majority of the system to be completed after Spring Break in approximately 5 weeks.   
 * Size constraints required the system to be compact and portable for demonstration.  
 * Reliability required the sound sensor to activate only under intended conditions without excessive false triggering.  
 
@@ -40,7 +39,7 @@ An Arduino microcontroller processes the sensor signal and compares it to a pred
 
 3. **Output Subsystem**  
 The output subsystem consists of three motors and an LED lighting system.  
-* Two motors control the motion of light arms, which are attached to wooden rods and a spool mechanism.  
+* Two motors with bobbin and fishing line control the motion of light arms, which are wooden rods with the LEDs attached.  
 * One motor rotates the disco ball at a constant speed.  
 * LEDs turn on simultaneously to illuminate the disco ball.  
 
@@ -48,9 +47,9 @@ The output subsystem consists of three motors and an LED lighting system.
 
 ### Mechanical Design and Assembly  
 
-The light arms are constructed using wooden rods connected to a spool mechanism driven by motors. When activated, the spool unwinds and lowers the arms into position. The disco ball is mounted to a separate motor that provides continuous rotation.  
+The light arms are constructed using wooden rods hinged to the top of the wooden enclosure and attached to a spool mechanism driven by motors with fishing line and a bobbin. When activated, the spool unwinds and lowers the arms into position. The disco ball is mounted to a separate motor that provides continuous rotation.  
 
-All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support and improves safety by containing electrical components and wiring.  
+All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support.  
 
 *INSERT ENGINEERING DRAWINGS HERE (fully labeled drawings with dimensions of light arms, spool mechanism, enclosure, and motor placement)*  
 
