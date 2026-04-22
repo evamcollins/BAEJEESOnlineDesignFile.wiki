@@ -1,4 +1,4 @@
-# Sound-Activated Disco Ball System Design File  
+# Disco Ball in a Box Design File  
 
 **Group Members:** Eva Collins, Logan Dick, Bailey DiOrio, Lindsay Hall  
 **Date Submitted:** April 24th, 2026  
