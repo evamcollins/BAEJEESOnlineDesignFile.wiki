@@ -74,227 +74,24 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 
 *INSERT FINAL CODE HERE (complete Arduino program controlling sensor input, motor activation, LED output, and reset condition)*  
 
-/*
-  3 DC motors + RGB LEDs controlled by a sound sensor
-*/
+<img width="682" height="842" alt="FullDiscoCodeSC1" src="https://github.com/user-attachments/assets/dec0f1e7-17ed-45c8-8569-eaf8a1066d98" />
 
-#define SOUND_SENSOR_PIN 4
 
-#define MOTOR2_PIN 7
+<img width="682" height="870" alt="FullDiscoCodeSC2" src="https://github.com/user-attachments/assets/b5872450-173c-400e-81a8-43367f21bc94" />
 
-#define RED_PIN   3
-#define GREEN_PIN 5
-#define BLUE_PIN  6
 
-const int AIN1 = 13;
-const int AIN2 = 12;
-const int PWMA = 11;
+<img width="682" height="765" alt="FullDiscoCodeSC3" src="https://github.com/user-attachments/assets/b79d2e32-655b-4ff5-93ed-fb67065363ae" />
 
-const int PWMB = 10;
-const int BIN2 = 9;
-const int BIN1 = 8;
 
-int motor1Speed = 50;
-int motor2Speed = 200;
-int motor3Speed = 50;
+<img width="682" height="810" alt="FullDiscoCodeSC4" src="https://github.com/user-attachments/assets/98bad6da-bfb4-4759-a9e1-c2e32304e2e5" />
 
-unsigned long colorChangeDelay = 251;
 
-// State control
-bool armsDown = false;
-bool lowering = false;
-bool raising = false;
-bool systemActive = false;
-bool waitingToReset = false;
-bool cooldown = false;   // NEW
+<img width="682" height="412" alt="FullDiscoCodeSC5" src="https://github.com/user-attachments/assets/eca71302-48cf-4c84-ae80-311146c61ee7" />
 
-unsigned long actionStartTime = 0;
-unsigned long soundStopTime = 0;
 
-int lastSoundState;
-int currentSoundState;
+<img width="682" height="777" alt="FullDiscoCodeSC6" src="https://github.com/user-attachments/assets/0b6b45bd-138e-4a34-8a52-e91d64e131e5" />
 
-void setup() {
-  Serial.begin(9600);
 
-  pinMode(AIN1, OUTPUT);
-  pinMode(AIN2, OUTPUT);
-  pinMode(PWMA, OUTPUT);
-
-  pinMode(BIN1, OUTPUT);
-  pinMode(BIN2, OUTPUT);
-  pinMode(PWMB, OUTPUT);
-
-  pinMode(SOUND_SENSOR_PIN, INPUT);
-  pinMode(MOTOR2_PIN, OUTPUT);
-
-  pinMode(RED_PIN, OUTPUT);
-  pinMode(GREEN_PIN, OUTPUT);
-  pinMode(BLUE_PIN, OUTPUT);
-
-  setColor(0, 0, 0);
-
-  rightMotor(0);
-  leftMotor(0);
-  analogWrite(MOTOR2_PIN, 0);
-
-  currentSoundState = digitalRead(SOUND_SENSOR_PIN);
-
-  randomSeed(analogRead(A1));
-}
-
-void loop() {
-  lastSoundState = currentSoundState;
-  currentSoundState = digitalRead(SOUND_SENSOR_PIN);
-  //Serial.println("Reading Sound Sensor");
-
-  // ===================== START SYSTEM =====================
-  if (!systemActive && !armsDown && !cooldown &&
-      lastSoundState == HIGH && currentSoundState == LOW) {
-
-    Serial.println("Sound detected → starting system");
-
-    systemActive = true;
-    lowering = true;
-    raising = false;
-    waitingToReset = false;
-
-    actionStartTime = millis();
-
-    analogWrite(MOTOR2_PIN, motor2Speed);
-  }
-
-  // ===================== LOWER ARMS =====================
-  if (lowering) {
-    rightMotor(motor1Speed);
-    leftMotor(motor3Speed);
-
-    if (millis() - actionStartTime >= 7000) {
-      rightMotor(0);
-      leftMotor(0);
-
-      lowering = false;
-      armsDown = true;
-
-      Serial.println("Arms lowered");
-    }
-  }
-
-  // ===================== RUNNING =====================
-  if (systemActive && armsDown && !lowering && !raising) {
-
-    analogWrite(MOTOR2_PIN, motor2Speed);
-
-    int r = random(0, 256);
-    int g = random(0, 256);
-    int b = random(0, 256);
-    setColor(r, g, b);
-
-    delay(colorChangeDelay);
-
-    // SOUND STOP DETECTED
-    if (currentSoundState == HIGH && !waitingToReset) {
-      Serial.println("Sound stopped → 5 sec delay");
-
-      waitingToReset = true;
-      soundStopTime = millis();
-    }
-
-    // CANCEL RESET IF SOUND RETURNS
-    if (currentSoundState == LOW && waitingToReset) {
-      waitingToReset = false;
-      Serial.println("Sound returned → cancel reset");
-    }
-
-    // AFTER 5 SECONDS → RESET
-    if (waitingToReset && millis() - soundStopTime >= 5000) {
-      Serial.println("Delay complete → raising arms");
-
-      raising = true;
-      systemActive = false;
-      waitingToReset = false;
-
-      actionStartTime = millis();
-
-      analogWrite(MOTOR2_PIN, 0); // STOP disco ball
-    }
-  }
-
-  // ===================== RAISE ARMS =====================
-  if (raising) {
-    rightMotor(-motor1Speed);
-    leftMotor(-motor3Speed);
-
-    if (millis() - actionStartTime >= 7000) {
-      rightMotor(0);
-      leftMotor(0);
-
-      raising = false;
-      armsDown = false;
-      cooldown = true;   // LOCK system
-
-      setColor(255, 255, 255);
-
-      Serial.println("System reset → waiting for silence");
-    }
-  }
-
-  // ===================== COOLDOWN =====================
-  if (cooldown) {
-    // Wait until sound sensor is quiet again
-    if (currentSoundState == HIGH) {
-      cooldown = false;
-      Serial.println("Ready for next trigger");
-    }
-  }
-}
-
-void setColor(int r, int g, int b)
-{
-  analogWrite(RED_PIN, r);
-  analogWrite(GREEN_PIN, g);
-  analogWrite(BLUE_PIN, b);
-}
-
-void rightMotor(int motorSpeed)
-{
-  if (motorSpeed > 0)
-  {
-    digitalWrite(AIN1, HIGH);
-    digitalWrite(AIN2, LOW);
-  }
-  else if (motorSpeed < 0)
-  {
-    digitalWrite(AIN1, LOW);
-    digitalWrite(AIN2, HIGH);
-  }
-  else
-  {
-    digitalWrite(AIN1, LOW);
-    digitalWrite(AIN2, LOW);
-  }
-  analogWrite(PWMA, abs(motorSpeed));
-}
-
-void leftMotor(int motorSpeed)
-{
-  if (motorSpeed > 0)
-  {
-    digitalWrite(BIN1, HIGH);
-    digitalWrite(BIN2, LOW);
-  }
-  else if (motorSpeed < 0)
-  {
-    digitalWrite(BIN1, LOW);
-    digitalWrite(BIN2, HIGH);
-  }
-  else
-  {
-    digitalWrite(BIN1, LOW);
-    digitalWrite(BIN2, LOW);
-  }
-  analogWrite(PWMB, abs(motorSpeed));
-}
 ---
 
 ### Design Development and Iteration  
