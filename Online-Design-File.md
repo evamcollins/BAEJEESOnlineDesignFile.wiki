@@ -123,10 +123,11 @@ After individual testing:
 * Reset behavior tested by lowering sound levels  
 
 **Test Equipment (with Model Numbers):**  
-* Multimeter: [INSERT MODEL NUMBER]  
-* Power Supply: [INSERT MODEL NUMBER]  
-* Arduino: [INSERT MODEL NUMBER]  
-* Sound Sensor: [INSERT MODEL NUMBER]  
+* 1 SparkFun RedBoard: DEV-13975
+* 1 Digital Sound Sensor: DIY-SOUND-SENSOR-NEW-2PCS
+* 2 10-mm, 4 pin, RGB LEDs: Not specified
+* 1 Motor Driver: ROB-14451
+* 1 Transistor: TIP31C
 
 ---
 
