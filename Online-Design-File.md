@@ -73,6 +73,7 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 ### Control Logic (Code)  
 
 *INSERT FINAL CODE HERE (complete Arduino program controlling sensor input, motor activation, LED output, and reset condition)*  
+
 /*
   3 DC motors + RGB LEDs controlled by a sound sensor
 */
@@ -294,7 +295,6 @@ void leftMotor(int motorSpeed)
   }
   analogWrite(PWMB, abs(motorSpeed));
 }
-
 ---
 
 ### Design Development and Iteration  
