@@ -51,7 +51,8 @@ The light arms are constructed using wooden rods hinged to the top of the wooden
 
 All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support.  
 
-*INSERT ENGINEERING DRAWINGS HERE (fully labeled drawings with dimensions of light arms, spool mechanism, enclosure, and motor placement)*  
+<img alt="image" src="https://github.com/user-attachments/assets/ecdd3b1e-9e34-466b-a6bc-915c5a43b348" />
+*Engineering Drawings and Design*
 
 ---
 
