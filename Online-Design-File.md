@@ -68,11 +68,11 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 * Power Supply: 5V DC Wall Adapter (USB power supply) connected to Arduino via USB cable; Arduino provides regulated 5V output to control circuitry  
 * Transistors/Drivers: SparkFun TB6612FNG Motor Driver — ROB-14451  
 * Other Components:  
-  * Resistors — 220Ω / 330Ω (LED current limiting)  
-  * Breadboard — Solderless breadboard (included in kit)  
+  * Resistors — 220Ω / 330Ω 
+  * Breadboard — Solderless breadboard  
   * Jumper Wires — Male-to-male jumper wire set  
   * USB Cable — Micro-B USB cable for power and programming  
-  * External power connections (battery pack wiring)  
+  
 
 ---
 
