@@ -58,7 +58,7 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 ### Electrical Design  
 
 
-<img width="1280" height="896" alt="DiscoBallSchematic_v1-schematic" src="https://github.com/user-attachments/assets/27183777-1b87-458a-a1e7-b2341591eeb7" />
+<img alt="DiscoBallSchematic_v1-schematic" src="https://github.com/user-attachments/assets/27183777-1b87-458a-a1e7-b2341591eeb7" />
 
 *Circuit Schematic*
 
