@@ -62,17 +62,18 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 **Component List with Model Numbers:**  
 
 * Arduino: SparkFun RedBoard Qwiic — DEV-15123  
-* Sound Sensor: SparkFun Sound Detector — SEN-14262  
+* Sound Sensor: SparkFun Digital Sound Detector — SEN-14262  
 * Motors (x3): TT DC Gear Motors (yellow plastic gearmotors, 3–6V DC, ~200 RPM, dual shaft, included in kit — no individual SKU)  
-* LEDs: RGB LED — COM-00105  
+* LEDs (x2): 10-mm, 4 pin, RGB LEDs — COM-00105  
 * Power Supply: 5V DC Wall Adapter (USB power supply) connected to Arduino via USB cable; Arduino provides regulated 5V output to control circuitry  
-* Transistors/Drivers: SparkFun TB6612FNG Motor Driver — ROB-14451  
+* Transistor: TIP31C
+* Motor Driver: SparkFun TB6612FNG Motor Driver — ROB-14451  
 * Other Components:  
-  * Resistors — 220Ω / 330Ω 
+  * Resistors — 2.2Ω / 220Ω (x3) / 1kΩ
   * Breadboard — Solderless breadboard  
   * Jumper Wires — Male-to-male jumper wire set  
   * USB Cable — Micro-B USB cable for power and programming  
-  
+  * 1 SparkFun RedBoard: DEV-13975
 
 ---
 
@@ -129,11 +130,7 @@ After individual testing:
 * Reset behavior tested by lowering sound levels  
 
 **Test Equipment (with Model Numbers):**  
-* 1 SparkFun RedBoard: DEV-13975
-* 1 Digital Sound Sensor: DIY-SOUND-SENSOR-NEW-2PCS
-* 2 10-mm, 4 pin, RGB LEDs: Not specified
-* 1 Motor Driver: ROB-14451
-* 1 Transistor: TIP31C
+
 
 ---
 
