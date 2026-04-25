@@ -158,6 +158,11 @@ Calibration improved reliability, though slight sensitivity to background noise 
 
 Testing results were primarily qualitative rather than numerical. System performance was evaluated based on response to sound input, activation reliability, and reset behavior. Observations showed consistent activation above the threshold and proper system reset when sound decreased. Minor sensitivity to background noise was observed, but overall performance remained reliable. 
 
+
+<img alt="FullSysteminMotion" src="https://github.com/user-attachments/assets/d455fabd-7f17-43a6-b72f-fc2801e9f9d4" />
+
+*Full System Functioning*
+
 ---
 
 ## Test Results Discussion  
