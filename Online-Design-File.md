@@ -60,13 +60,19 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 *INSERT CIRCUIT SCHEMATIC HERE (complete labeled wiring diagram including Arduino, sound sensor, motors, LEDs, and power connections)*  
 
 **Component List with Model Numbers:**  
-* Arduino: [INSERT MODEL]  
-* Sound Sensor: [INSERT MODEL]  
-* Motors (x3): [INSERT MODEL + VOLTAGE + RPM]  
-* LEDs: [INSERT TYPE/MODEL]  
-* Power Supply: [INSERT MODEL/VOLTAGE]  
-* Transistors/Drivers: [INSERT MODEL]  
-* Other Components: [RESISTORS, WIRES, ETC.]  
+
+* Arduino: SparkFun RedBoard Qwiic — DEV-15123  
+* Sound Sensor: SparkFun Sound Detector — SEN-14262  
+* Motors (x3): TT DC Gear Motors (yellow plastic gearmotors, 3–6V DC, ~200 RPM, dual shaft, included in kit — no individual SKU)  
+* LEDs: RGB LED — COM-00105  
+* Power Supply: 5V DC Wall Adapter (USB power supply) connected to Arduino via USB cable; Arduino provides regulated 5V output to control circuitry  
+* Transistors/Drivers: SparkFun TB6612FNG Motor Driver — ROB-14451  
+* Other Components:  
+  * Resistors — 220Ω / 330Ω (LED current limiting)  
+  * Breadboard — Solderless breadboard (included in kit)  
+  * Jumper Wires — Male-to-male jumper wire set  
+  * USB Cable — Micro-B USB cable for power and programming  
+  * External power connections (battery pack wiring)  
 
 ---
 
