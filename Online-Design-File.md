@@ -132,8 +132,8 @@ After individual testing:
 * Specific troubleshooting of the sound sensor required observing its behavior on an oscilloscope
 
 **Test Equipment:**  
-JBL Go 3 Portable Speaker - JBLGO3TEALAM
-Tektronix Oscilloscope - TBS1052B
+* JBL Go 3 Portable Speaker - JBLGO3TEALAM
+* Tektronix Oscilloscope - TBS1052B
 
 ---
 
