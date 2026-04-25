@@ -17,7 +17,7 @@ The final system successfully demonstrates coordinated control of multiple actua
 
 ### Problem Definition  
 
-The problem addressed in this project is the lack of an automatic disco ball system that responds dynamically to sound. The system must detect sound levels, activate mechanical motion and lighting, and return to its original configuration when sound decreases. The design must be reliable, safe, compact, and cost-effective.
+The problem addressed in this project is the lack of an automatic disco ball system that responds dynamically to sound and can be easily transported from party to party. The system must detect sound levels, activate mechanical motion and lighting, and return to its original configuration when sound decreases. The design must be reliable, safe, compact, and cost-effective.
 
 ### Design Constraints and Known Information  
 
@@ -39,7 +39,7 @@ An Arduino microcontroller processes the sensor signal and compares it to a pred
 
 3. **Output Subsystem**  
 The output subsystem consists of three motors and an LED lighting system.  
-* Two motors with bobbin and fishing line control the motion of light arms, which are wooden rods with the LEDs attached.  
+* Two motors with bobbin and thread control the motion of light arms, which are wooden rods with the LEDs attached.  
 * One motor rotates the disco ball at a constant speed.  
 * LEDs turn on simultaneously to illuminate the disco ball.  
 
