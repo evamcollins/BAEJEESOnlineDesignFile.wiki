@@ -53,7 +53,7 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 
 <img alt="image" src="https://github.com/user-attachments/assets/ecdd3b1e-9e34-466b-a6bc-915c5a43b348" />
 
-Engineering Drawings and Design
+*Engineering Drawings and Design*
 
 ---
 
@@ -62,7 +62,7 @@ Engineering Drawings and Design
 
 <img alt="DiscoBallSchematic_v1-schematic" src="https://github.com/user-attachments/assets/27183777-1b87-458a-a1e7-b2341591eeb7" />
 
-Circuit Schematic
+*Circuit Schematic*
 
 
 **Component List with Model Numbers:**  
@@ -101,7 +101,7 @@ Circuit Schematic
 
 <img width="682" height="777" alt="FullDiscoCodeSC6" src="https://github.com/user-attachments/assets/0b6b45bd-138e-4a34-8a52-e91d64e131e5" />
 
-Complete Final Code in Arduino IDE for Automated Disco Ball System
+*Complete Final Code in Arduino IDE for Automated Disco Ball System*
 
 
 ---
