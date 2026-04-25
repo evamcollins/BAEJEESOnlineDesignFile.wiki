@@ -101,7 +101,7 @@ Circuit Schematic
 
 <img width="682" height="777" alt="FullDiscoCodeSC6" src="https://github.com/user-attachments/assets/0b6b45bd-138e-4a34-8a52-e91d64e131e5" />
 
-
+Complete Final Code in Arduino IDE for Automated Disco Ball System
 ---
 
 ### Design Development and Iteration  
