@@ -65,25 +65,22 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 
 **Component List with Model Numbers:**  
 
-* Arduino: SparkFun RedBoard Qwiic — DEV-15123  
-* Sound Sensor: SparkFun Digital Sound Detector — SEN-14262  
-* Motors (x3): TT DC Gear Motors (yellow plastic gearmotors, 3–6V DC, ~200 RPM, dual shaft, included in kit — no individual SKU)  
-* LEDs (x2): 10-mm, 4 pin, RGB LEDs — COM-00105  
+* Arduino: SparkFun RedBoard Qwiic - DEV-15123  
+* Sound Sensor: SparkFun Digital Sound Detector - SEN-14262  
+* Motors (x3): TT DC Gear Motors (yellow plastic gearmotors, 3–6V DC, ~200 RPM, dual shaft, included in kit - no individual SKU)  
+* LEDs (x2): 10-mm, 4 pin, RGB LEDs - COM-00105  
 * Power Supply: 5V DC Wall Adapter (USB power supply) connected to Arduino via USB cable; Arduino provides regulated 5V output to control circuitry  
-* Transistor: TIP31C
+* Transistor - TIP31C
 * Motor Driver: SparkFun TB6612FNG Motor Driver — ROB-14451  
-* Other Components:  
-  * Resistors — 2.2Ω / 220Ω (x3) / 1kΩ
-  * Breadboard — Solderless breadboard  
-  * Jumper Wires — Male-to-male jumper wire set  
-  * USB Cable — Micro-B USB cable for power and programming  
-  * 1 SparkFun RedBoard: DEV-13975
+* Resistors - 2.2Ω / 220Ω (x3) / 1kΩ
+* Breadboard - Solderless breadboard  
+* Jumper Wires - Male-to-male jumper wire set  
+* USB Cable - Micro-B USB cable for power and programming  
+* 1 SparkFun RedBoard - DEV-13975
 
 ---
 
-### Control Logic (Code)  
-
-*INSERT FINAL CODE HERE (complete Arduino program controlling sensor input, motor activation, LED output, and reset condition)*  
+### Control Logic (Code)   
 
 <img width="682" height="842" alt="FullDiscoCodeSC1" src="https://github.com/user-attachments/assets/dec0f1e7-17ed-45c8-8569-eaf8a1066d98" />
 
@@ -124,17 +121,19 @@ Final adjustments included:
 
 Testing was conducted in a structured sequence to ensure each component functioned correctly before full system integration.  
 
-* Sound sensor tested under varying sound levels to determine threshold  
-* LEDs tested for brightness and reflection effectiveness  
-* Motors tested individually for motion (light arms and rotation)  
+* Sound sensor tested under varying sound levels to determine the sensitivity needed
+* LEDs tested for brightness and reflection effectiveness in a dark room when shone onto the disco ball in the box
+* Motors tested individually for motion
 
 After individual testing:  
-* All components were combined into one circuit  
-* System tested using music and controlled sound input  
-* Reset behavior tested by lowering sound levels  
+* All components were integrated into one circuit  
+* System tested using music and other controlled sound inputs (ex: snaps, claps)
+* Reset behavior tested by lowering sound levels and observing motors
+* Specific troubleshooting of the sound sensor required observing its behavior on an oscilloscope
 
-**Test Equipment (with Model Numbers):**  
-
+**Test Equipment:**  
+JBL Go 3 Portable Speaker - JBLGO3TEALAM
+Tektronix Oscilloscope - TBS1052B
 
 ---
 
