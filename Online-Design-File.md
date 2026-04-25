@@ -52,7 +52,8 @@ The light arms are constructed using wooden rods hinged to the top of the wooden
 All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support.  
 
 <img alt="image" src="https://github.com/user-attachments/assets/ecdd3b1e-9e34-466b-a6bc-915c5a43b348" />
-*Engineering Drawings and Design*
+
+Engineering Drawings and Design
 
 ---
 
@@ -61,7 +62,7 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 
 <img alt="DiscoBallSchematic_v1-schematic" src="https://github.com/user-attachments/assets/27183777-1b87-458a-a1e7-b2341591eeb7" />
 
-*Circuit Schematic*
+Circuit Schematic
 
 
 **Component List with Model Numbers:**  
