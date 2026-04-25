@@ -47,7 +47,7 @@ The output subsystem consists of three motors and an LED lighting system.
 
 ### Mechanical Design and Assembly  
 
-The light arms are constructed using wooden rods hinged to the top of the wooden enclosure and attached to a spool mechanism driven by motors with fishing line and a bobbin. When activated, the spool unwinds and lowers the arms into position. The disco ball is mounted to a separate motor that provides continuous rotation.  
+The light arms are constructed using wooden rods hinged to the top of the wooden enclosure and attached to a spool mechanism driven by motors with thread and a bobbin. When activated, the spool unwinds and lowers the arms into position. The disco ball is mounted to a separate motor that provides continuous rotation.  
 
 All components are housed within a wooden enclosure. Holes were drilled through the top of the box to allow the disco ball, light arms, and wiring to extend outward. The enclosure provides structural support.  
 
@@ -105,7 +105,7 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 ### Design Development and Iteration  
 
 Initial testing focused on individual subsystems before full integration.  
-* The sound sensor was tested first to determine appropriate threshold values.  
+* The sound sensor was tested first to determine appropriate threshold values by adjusting its built-in potentiometer with a screwdriver.  
 * The LED system was tested to confirm brightness and functionality.  
 * Each of the three motors was tested independently to verify motion and reliability.  
 
@@ -139,6 +139,8 @@ After individual testing:
 
 ## Testing Results  
 
+After troubleshooting and refinement, the final system was tested for performance.
+
 The system successfully activated when sound levels exceeded the defined threshold.  
 * Light arms lowered smoothly using the spool mechanism  
 * Disco ball rotated continuously  
@@ -150,13 +152,13 @@ The system reset properly when sound levels dropped below the threshold.
 
 Calibration improved reliability, though slight sensitivity to background noise remained.  
 
-*INSERT DATA TABLE HERE (sound threshold values, response time, reset delay measurements)*  
+Testing results were primarily qualitative rather than numerical. System performance was evaluated based on response to sound input, activation reliability, and reset behavior. Observations showed consistent activation above the threshold and proper system reset when sound decreased. Minor sensitivity to background noise was observed, but overall performance remained reliable. 
 
 ---
 
 ## Test Results Discussion  
 
-The system performs effectively when sound levels are clearly above background noise. The coordinated activation of motors and lighting demonstrates successful integration of subsystems.  
+The system performs effectively when sound levels are clearly above background noise. The coordinated activation of motors and lighting demonstrates successful integration of subsystems. During development, the system initially struggled to maintain activation when continuous sound was present, often resetting even when music was still playing. This issue was traced to the sensitivity and threshold settings of the sound sensor. The threshold was adjusted using a built-in potentiometer, which required manual tuning and made it difficult to assign an exact value. Through trial and error, the threshold and delay were refined, which improved system stability and prevented unintended resets.  
 
 The system can:  
 * Detect sound and activate all subsystems simultaneously  
