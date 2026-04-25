@@ -57,7 +57,11 @@ All components are housed within a wooden enclosure. Holes were drilled through 
 
 ### Electrical Design  
 
-*INSERT CIRCUIT SCHEMATIC HERE (complete labeled wiring diagram including Arduino, sound sensor, motors, LEDs, and power connections)*  
+
+<img width="1280" height="896" alt="DiscoBallSchematic_v1-schematic" src="https://github.com/user-attachments/assets/27183777-1b87-458a-a1e7-b2341591eeb7" />
+
+*Circuit Schematic*
+
 
 **Component List with Model Numbers:**  
 
